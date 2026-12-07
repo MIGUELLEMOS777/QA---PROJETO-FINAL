@@ -1,13 +1,12 @@
 {
-  "name": "qa-projeto-final-loja-gamer",
+  "name": "nexo-pc-projeto-final",
   "version": "1.0.0",
-  "description": "Automação de testes E2E com Cypress, com fluxos escritos no contexto de uma loja de PC gamer",
+  "description": "Site demonstrativo de serviços para PCs gamer com testes E2E Cypress",
   "scripts": {
     "cy:open": "cypress open",
-    "test": "cypress run --spec \"cypress/e2e/projetoFinal/**\"",
-    "test:sauce": "cypress run --spec \"cypress/e2e/projetoFinal/saucedemoFluxo.cy.js\"",
-    "test:orange": "cypress run --spec \"cypress/e2e/projetoFinal/orangeRH.cy.js\"",
-    "test:automation": "cypress run --spec \"cypress/e2e/projetoFinal/automationExercise.cy.js\""
+    "test": "cypress run",
+    "test:servicos": "cypress run --spec \"cypress/e2e/projetoFinal/servicosPc.cy.js\"",
+    "test:visivel": "cypress run --headed --spec \"cypress/e2e/projetoFinal/servicosPc.cy.js\""
   },
   "keywords": ["cypress", "e2e", "qa", "automacao-de-testes"],
   "license": "ISC",
