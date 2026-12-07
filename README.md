@@ -104,3 +104,8 @@ O site é servido automaticamente em `http://127.0.0.1:4173` durante a execuçã
 ## Observação
 
 Este repositório é um projeto de demonstração de interface e automação. O formulário ainda não envia solicitações para uma equipe, não armazena dados e não realiza pagamentos ou venda de componentes.
+
+## Integrantes
+
+- Miguel Lemos
+- Gabriel Ferreira
